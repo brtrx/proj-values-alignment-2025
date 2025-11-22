@@ -1,0 +1,7 @@
+# Ignore the plots folder
+plots/
+
+# Ignore other common files
+*.pyc
+__pycache__/
+.env
